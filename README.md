@@ -56,8 +56,6 @@ A campus WiFi simulator with live traffic charts, bandwidth policies and separat
 
 ## Gear
 
-| | |
-|---|---|
-| **Models** | PyTorch, scikit-learn, Gemini, Llama 3 on Groq, Whisper, Agno, LangChain |
-| **Retrieval** | Sentence embeddings, BM25, hybrid search, pgvector |
-| **Systems** | Python, SQL, TypeScript, FastAPI, Flask, PostgreSQL, Docker, pytest |
+- **Models:** PyTorch, scikit-learn, Gemini, Llama 3 on Groq, Whisper, Agno, LangChain
+- **Retrieval:** sentence embeddings, BM25, hybrid search, pgvector
+- **Systems:** Python, SQL, TypeScript, FastAPI, Flask, PostgreSQL, Docker, pytest
