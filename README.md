@@ -7,7 +7,7 @@
 
 I'm in the final year of a B.Tech in Communication and Computer Engineering at LNMIIT, Jaipur. In summer 2025 I was a machine learning intern at Saisatwik Technologies, where I built and deployed five applications for business users.
 
-**Available full-time January to June 2027, graduating 2027.** I'm looking for AI engineering and forward-deployed work. See **[my portfolio](https://skaralpha0407.github.io)**, or reach me on [LinkedIn](https://linkedin.com/in/shreyas-rai-97b31b281).
+**Available full-time January to June 2027, graduating 2027.** I'm looking for AI engineering and forward-deployed work. See **[my portfolio](https://skaralpha0407.github.io)**, or reach me on [LinkedIn](https://www.linkedin.com/in/shreyas-rai-lnmiit/).
 
 ## Side A: language models
 
