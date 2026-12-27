@@ -5,9 +5,9 @@
 </picture>
 </p>
 
-I'm in the final year of a B.Tech in Communication and Computer Engineering at LNMIIT, Jaipur. In summer 2025 I was a machine learning intern at Saisatwik Technologies, where I built and deployed five AI applications for business users.
+I'm in the final year of a B.Tech in Communication and Computer Engineering at LNMIIT, Jaipur. In summer 2025 I was a machine learning intern at Saisatwik Technologies, where I built and deployed five applications for business users.
 
-**Available full-time January to June 2027, graduating 2027.** I'm looking for AI engineering and forward-deployed work. The best way to reach me is [LinkedIn](https://linkedin.com/in/shreyas-rai-97b31b281).
+**Available full-time January to June 2027, graduating 2027.** I'm looking for AI engineering and forward-deployed work. See **[my portfolio](https://skaralpha0407.github.io)**, or reach me on [LinkedIn](https://linkedin.com/in/shreyas-rai-97b31b281).
 
 ## Side A: language models
 
@@ -30,7 +30,7 @@ I then broke it on purpose. Swapping half the query words for unfamiliar ones co
 
 ### A2. [Sentiment under noise](https://github.com/SKARAlpha0407/BTP)
 
-BERT, GloVe and FastText classifiers, compared on 25,000 IMDb reviews. BERT won on clean text with 91.1% accuracy, then fell behind FastText once 30% of the words were unfamiliar.
+BERT, GloVe and FastText classifiers, compared on 25,000 IMDb reviews with two classmates. BERT won on clean text with 91.1% accuracy, then fell behind FastText once 30% of the words were unfamiliar.
 
 `PyTorch` `LIME` `t-SNE`
 
