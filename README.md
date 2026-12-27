@@ -1,4 +1,9 @@
-<img src="assets/banner.svg" width="100%" alt="Shreyas Kumar Rai, AI engineer. I build LLM systems and measure where they break. Shown as a drum machine playing a techno pattern on four tracks: retrieval, evals, agents and shipping.">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Shreyas Kumar Rai, AI engineer. I build LLM systems and measure where they break. Shown as a drum machine playing a techno pattern on four tracks: retrieval, evals, agents and shipping.">
+</picture>
+</p>
 
 I'm in the final year of a B.Tech in Communication and Computer Engineering at LNMIIT, Jaipur. In summer 2025 I was a machine learning intern at Saisatwik Technologies, where I built and deployed five AI applications for business users.
 
@@ -6,30 +11,53 @@ I'm in the final year of a B.Tech in Communication and Computer Engineering at L
 
 ## Side A: language models
 
-**A1. [Kavosh](https://github.com/SKARAlpha0407/BTP_SEM_07)**<br>
-Searches arXiv by meaning, summarises each paper with an LLM, and checks every summary against the abstract. I tested it on 816 papers with deliberately corrupted queries: adding BM25 to MiniLM's dense search cut its nDCG@10 loss at 50% unfamiliar words from 0.43 to 0.24.<br>
-<sub>Python, FastAPI, PostgreSQL + pgvector, Groq, Next.js</sub>
+### A1. [Kavosh](https://github.com/SKARAlpha0407/BTP_SEM_07)
 
-**A2. [Sentiment under noise](https://github.com/SKARAlpha0407/BTP)**<br>
-Compares BERT, GloVe and FastText classifiers on 25,000 IMDb reviews. BERT won on clean text with 91.1% accuracy, then fell behind FastText once 30% of the words were unfamiliar.<br>
-<sub>PyTorch, LIME, t-SNE</sub>
+Type a research topic and Kavosh searches arXiv by meaning, summarises each paper with an LLM, checks every summary against its abstract, and draws a 3D map of how the papers relate.
+
+I then broke it on purpose. Swapping half the query words for unfamiliar ones cost dense search 0.43 of its nDCG@10. Adding BM25 cut that loss to 0.24.
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/noise-dark.svg">
+  <img src="assets/noise-light.svg" width="100%" alt="Line chart of search quality as query words become unfamiliar. At 50% unfamiliar words, BM25 scores 0.84, the BM25 and MiniLM hybrid 0.74, and MiniLM alone 0.52.">
+</picture>
+</p>
+
+<sub>The queries are paper titles, which share words with their abstracts, so this test favours BM25. [Method and full results](https://github.com/SKARAlpha0407/BTP_SEM_07/blob/main/REPORT.md#8-evaluation-and-results)</sub>
+
+`Python` `FastAPI` `PostgreSQL + pgvector` `Groq` `Next.js`
+
+### A2. [Sentiment under noise](https://github.com/SKARAlpha0407/BTP)
+
+BERT, GloVe and FastText classifiers, compared on 25,000 IMDb reviews. BERT won on clean text with 91.1% accuracy, then fell behind FastText once 30% of the words were unfamiliar.
+
+`PyTorch` `LIME` `t-SNE`
 
 ## Side B: teaching, radio and networks
 
-**B1. [Hands on DL](https://github.com/SKARAlpha0407/hands-on-dl)** ([open the course](https://skaralpha0407.github.io/hands-on-dl/))<br>
-A free deep learning course in 22 lessons, with PyTorch and TensorFlow side by side. The exercises, quizzes and games run in your browser, with no account.<br>
-<sub>PyTorch, TensorFlow, Astro, TypeScript</sub>
+### B1. [Hands on DL](https://skaralpha0407.github.io/hands-on-dl/)
 
-**B2. [Reflecting-surface beamforming](https://github.com/SKARAlpha0407/wcom-irs-beamforming)**<br>
-Re-implements Wu and Zhang's 2019 paper on steering radio signals with a passive reflecting surface. In my simulation, a 40-element surface cut the transmit power needed at 50 m by 18.4 dB.<br>
-<sub>Python, NumPy, CVXPY, LaTeX</sub>
+A free deep learning course in 22 lessons, with PyTorch and TensorFlow side by side. The exercises, quizzes and games run in your browser, with no account. [Open the course](https://skaralpha0407.github.io/hands-on-dl/) or [read the code](https://github.com/SKARAlpha0407/hands-on-dl).
 
-**B3. [SanchaarGrid](https://github.com/SKARAlpha0407/scwms-sim)**<br>
-Simulates a campus WiFi network, with live traffic charts, bandwidth policies and separate admin, faculty and student access.<br>
-<sub>Next.js, TypeScript, Pusher</sub>
+`PyTorch` `TensorFlow` `Astro` `TypeScript`
+
+### B2. [Reflecting-surface beamforming](https://github.com/SKARAlpha0407/wcom-irs-beamforming)
+
+A re-implementation of Wu and Zhang's 2019 paper on steering radio signals with a passive reflecting surface. In my simulation, a 40-element surface cut the transmit power needed at 50 m by 18.4 dB.
+
+`Python` `NumPy` `CVXPY` `LaTeX`
+
+### B3. [SanchaarGrid](https://github.com/SKARAlpha0407/scwms-sim)
+
+A campus WiFi simulator with live traffic charts, bandwidth policies and separate admin, faculty and student access.
+
+`Next.js` `TypeScript` `Pusher`
 
 ## Gear
 
-**Models:** PyTorch, scikit-learn, Gemini, Llama 3 on Groq, Whisper, Agno, LangChain<br>
-**Retrieval:** sentence embeddings, BM25, hybrid search, pgvector<br>
-**Systems:** Python, SQL, TypeScript, FastAPI, Flask, PostgreSQL, Docker, pytest
+| | |
+|---|---|
+| **Models** | PyTorch, scikit-learn, Gemini, Llama 3 on Groq, Whisper, Agno, LangChain |
+| **Retrieval** | Sentence embeddings, BM25, hybrid search, pgvector |
+| **Systems** | Python, SQL, TypeScript, FastAPI, Flask, PostgreSQL, Docker, pytest |
