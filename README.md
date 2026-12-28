@@ -11,9 +11,9 @@ I'm in the final year of a B.Tech in Communication and Computer Engineering at L
 
 ## Side A: language models
 
-### A1. [Kavosh](https://github.com/SKARAlpha0407/BTP_SEM_07)
+### A1. [Kavosh](https://github.com/SKARAlpha0407/kavosh)
 
-Type a research topic and Kavosh searches arXiv by meaning, summarises each paper with an LLM, checks every summary against its abstract, and draws a 3D map of how the papers relate.
+Type a research topic and Kavosh searches arXiv by meaning, summarises each paper with an LLM, checks every summary against its abstract, and draws a 3D map of how the papers relate. [Try it live](https://kavosh-app.vercel.app).
 
 I then broke it on purpose. Swapping half the query words for unfamiliar ones cost dense search 0.43 of its nDCG@10. Adding BM25 cut that loss to 0.24.
 
@@ -24,7 +24,7 @@ I then broke it on purpose. Swapping half the query words for unfamiliar ones co
 </picture>
 </p>
 
-<sub>The queries are paper titles, which share words with their abstracts, so this test favours BM25. [Method and full results](https://github.com/SKARAlpha0407/BTP_SEM_07/blob/main/REPORT.md#8-evaluation-and-results)</sub>
+<sub>The queries are paper titles, which share words with their abstracts, so this test favours BM25. [Method and full results](https://github.com/SKARAlpha0407/kavosh/blob/main/REPORT.md#8-evaluation-and-results)</sub>
 
 `Python` `FastAPI` `PostgreSQL + pgvector` `Groq` `Next.js`
 
